@@ -51,7 +51,27 @@
 8dropout
 每次训练的时候让一部分的w关掉，网络的结构就发生了变化，这样能让每一个神经元都认真学习哈哈哈哈哈
 但是在测试的是欧，需要在每一个w前乘以一个dropout rate
-dropout 其实是一种ensemeble
+dropout 其实是一种ensemble
+
+卷积神经网络
+首先图片像素非常多，我们只需要把一小块放进去--卷积层--使用不同filter来获取不同的特征
+同时我们可以使用采样，因为采样基本不会改变图片的信息--池化层
+结构就是卷积层和池化层（最大池化）
+
+zero padding就是卷积filter在图像边缘的时候，使用0来补齐。
+
+not fully connected 对于一个神经元不需要把所有的参数都传输进来
+shared weights 对于同一个filter的weights是一样的
+
+Recurrent Neural Network
+有记忆的网络
+隐藏层的输出储存在内存中 可以被作为下一个的输入
+error surface 很变态
+RNN中的关键技术就是Long Short-term Memory(LSTM)
+可以用来机器翻译
+
+其他的新的技术：高速公路highway network 它可以自动决定到底需要多少层
+
 
 
 
